@@ -25,4 +25,7 @@ Los hechos almacenan los vínculos directos. Las reglas combinan esos hechos par
 
 ## Pruebas
 
-Ejecuta `swipl -s pruebas.pl -g run_tests -t halt` desde la carpeta del proyecto. Los diez casos comprueban relaciones verdaderas, relaciones falsas y respuestas con variables. La salida de la ejecución se conserva en `resultados.txt`.
+Ejecuta `swipl -s pruebas.pl -g run_tests -t halt` desde la carpeta del proyecto. Los diez casos comprueban relaciones verdaderas, relaciones falsas y respuestas con variables. 
+
+<img width="871" height="533" alt="image" src="https://github.com/user-attachments/assets/b9138573-d7fd-4adc-9934-2e7377105fb6" />
+
